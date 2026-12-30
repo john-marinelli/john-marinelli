@@ -1,6 +1,5 @@
 ## hi
 
-I'm John, a software/data engineer currently attending school for Electrical Engineering.
-I host stuff over at Codeberg (https://codeberg.org/john-marinelli), as well.
+I'm John, a software/data engineer currently attending the Colorado School of Mines.
 
-I also post about music, math and other stuff at [jmarinelli.com](https://jmarinelli.com).
+I post about music, math and various other things at [jmarinelli.com](https://jmarinelli.com). 
