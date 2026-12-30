@@ -1,7 +1,6 @@
 ## hi
 
 I'm John, a software/data engineer currently attending school for Electrical Engineering.
-I've moved over to Codeberg (https://codeberg.org/john-marinelli) and self-hosted Forgejo, but I will still occasionally host software
-here, mostly if I've generated any amount of it using an LLM.
+I host stuff over at Codeberg (https://codeberg.org/john-marinelli), as well.
 
-I also post about music, math and other stuff at [jmarinelli.com](https://jmarinelli.com). I'm also on BlueSky at [@jmarinelli.com](https://bsky.app/profile/jmarinelli.com).
+I also post about music, math and other stuff at [jmarinelli.com](https://jmarinelli.com).
